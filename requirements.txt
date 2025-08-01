@@ -1,0 +1,7 @@
+streamlit
+psutil
+requests
+python-dotenv
+web3
+schedule
+pycoingecko
